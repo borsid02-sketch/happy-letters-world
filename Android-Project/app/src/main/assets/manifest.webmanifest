@@ -1,0 +1,10 @@
+{
+  "name": "عالم الحروف السعيد",
+  "short_name": "عالم الحروف",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#8be0ff",
+  "theme_color": "#39b9e8",
+  "lang": "ar",
+  "dir": "rtl"
+}
