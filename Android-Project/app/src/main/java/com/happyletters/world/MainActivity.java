@@ -56,8 +56,9 @@ public class MainActivity extends Activity {
     public void onBackPressed() {
         if (webView != null) {
             webView.evaluateJavascript(
-                "(function(){var h=document.getElementById('home');var a=document.getElementById('activities');"
-                + "if(h&&a&&a.classList.contains('active')){showHome();return true;}return false;}())",
+                "(function(){var g=document.getElementById('game');var a=document.getElementById('activities');"
+                + "if(g&&g.classList.contains('active')){closeGame();return true;}"
+                + "if(a&&a.classList.contains('active')){showHome();return true;}return false;}())",
                 value -> {
                     if (!"true".equals(value)) super.onBackPressed();
                 });
