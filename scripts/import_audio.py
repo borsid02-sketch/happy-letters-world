@@ -17,8 +17,7 @@ AR_LETTERS = {
 
 def main():
     if not BUNDLES:
-        print("No stage-6 audio ZIP found in repository root; audio import skipped.")
-        return
+        raise SystemExit("Required audio bundle Happy_Letters_World_audio_integration_stage6*.zip is missing from repository root.")
     bundle = BUNDLES[-1]
     with zipfile.ZipFile(bundle) as archive:
         infos = [i for i in archive.infolist() if not i.is_dir() and i.filename.lower().endswith(".mp3")]
