@@ -1,0 +1,5 @@
+بناء APK آلياً:
+- يتم البناء عبر GitHub Actions عند تحديث ملفات Android-Project أو تشغيل workflow يدوياً.
+- اسم ملف الناتج: app-debug.apk
+- بعد نجاح البناء افتح Actions ثم Build Android APK ثم Artifacts لتنزيل Happy-Letters-World-debug-apk.zip.
+- هذه نسخة Debug للتثبيت والاختبار، وليست نسخة Release موقعة للنشر في Google Play.
