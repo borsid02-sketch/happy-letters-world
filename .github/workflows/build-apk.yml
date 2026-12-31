@@ -6,6 +6,8 @@ on:
     branches: [main]
     paths:
       - "Android-Project/**"
+      - "scripts/**"
+      - "Happy_Letters_World_audio_integration_stage6*.zip"
       - ".github/workflows/build-apk.yml"
 
 permissions:
@@ -28,6 +30,9 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           packages: platform-tools platforms;android-35 build-tools;35.0.0
+
+      - name: Import audio recordings
+        run: python3 scripts/import_audio.py
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4

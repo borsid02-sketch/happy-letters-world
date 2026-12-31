@@ -50,6 +50,11 @@ public class MainActivity extends Activity {
                 textToSpeech.speak(text, TextToSpeech.QUEUE_FLUSH, null, "happy-letters");
             });
         }
+
+        @JavascriptInterface
+        public void stop() {
+            if (textToSpeech != null) runOnUiThread(() -> textToSpeech.stop());
+        }
     }
 
     @Override
